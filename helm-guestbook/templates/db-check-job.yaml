@@ -11,7 +11,7 @@ spec:
         restartPolicy: Never
         containers:
           - name: db-check
-             image: busybox
+            image: busybox
              env:
                - name : DB_HOST
                  valueFrom:
