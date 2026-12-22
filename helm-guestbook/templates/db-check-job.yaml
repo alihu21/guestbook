@@ -12,10 +12,10 @@ spec:
         containers:
           - name: db-check
             image: busybox
-             env:
+            env:
                - name : DB_HOST
                  valueFrom:
                    configMapKeyRef:
                       name: db-config
                       key: host
-             command: ["sh", "-c", "echo \"DB host: $DB_HOST\"; sleep 5"]
+            command: ["sh", "-c", "echo \"DB host: $DB_HOST\"; sleep 5"]
